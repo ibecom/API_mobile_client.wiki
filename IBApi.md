@@ -26,13 +26,15 @@
 data - данные инициализации (в частном случае - строка в формате GeoJSON) 
 Формат данных описан в [соответствующем файле IBApi_InitData](IBApi_InitData)
 
+andKey - только для iOS, строка лицензии, открывающая функционал и определяющая время действия.
+
 #### Возвращаемое значение
 [Структура ошибки IBError](IBError), в случае возникновения ошибки.
 
 #### Интерфейс iOS
 
 ```objc
- + (IBError*) initApiWithData:(id)data;
+ + (IBError*) initApiWithData:(id)data (string)andKey;
 ```
 
 #### Интерфейс Android
